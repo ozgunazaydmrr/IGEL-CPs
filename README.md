@@ -26,7 +26,7 @@
 ### 🎯 My Goals
 
 - Improve my programming skills.
-- Build exciting projects.
+  
 - Become a successful engineer.
 
 ---
